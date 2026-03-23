@@ -1,0 +1,5 @@
+{
+  "name": "AuraGold: Multi-Scale Forecasting",
+  "description": "Advanced gold price forecasting using Wavelet Decomposition and Attention-based LSTM with AI-driven explainability.",
+  "requestFramePermissions": []
+}
